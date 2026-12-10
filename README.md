@@ -23,7 +23,8 @@ ii) Set VCE to a particular value and vary VBE in regular intervals of steps and
 
 iii) Plot the graph: VBE vs IB for a constant VCE.
 
-<img width="1110" height="682" alt="image" src="https://github.com/user-attachments/assets/965713e2-7eb7-4484-8581-32579b4d177d" />
+<img width="873" height="1280" alt="WhatsApp Image 2026-12-10 at 8 35 42 AM (1)" src="https://github.com/user-attachments/assets/e35e97d6-67d1-4786-a2a7-b9834bb37a7b" />
+
 
 # Output Characteristics
 i) Connect the circuit as per the circuit diagram.
@@ -32,7 +33,8 @@ ii) Set IB and vary VCE in regular intervals of steps and note down the correspo
 
 iii) Plot the graph: VCE vs IC for a constant IB.
 
-<img width="1107" height="712" alt="image" src="https://github.com/user-attachments/assets/451207ca-b3b3-4e06-8ec4-35273d1ba370" />
+<img width="1600" height="1235" alt="WhatsApp Image 2026-12-10 at 8 35 43 AM" src="https://github.com/user-attachments/assets/b04b24d3-f642-44c1-b5ca-9caca2de9b33" />
+
 
 # Result
 Thus, the transistor characteristics of CE amplifier was determined by simulation using LTSpice.
